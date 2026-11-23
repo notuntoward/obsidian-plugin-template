@@ -27,7 +27,7 @@ Never search for a vault, change its link or build/copy from another checkout.
 - Fast bundle: `npm run bundle` (<1s).
 - Verify artifact: `npm run verify -- "<fingerprint>"` (<100ms).
 - Lint: `npm run lint` (ESLint with `eslint-plugin-obsidianmd` rules, zero warnings).
-- Type-check: `npm run build` (runs lint, `tsc --noEmit`, and bundle).
+- Type-check: `npm run typecheck`; `npm run build` includes checks, unit tests and the production bundle.
 - Unit tests: `npm test` or `npm run test:run` (Vitest). `obsidian` resolves to `tests/__mocks__/obsidian.ts` which re-exports `commons/testing/obsidian-mock`.
 - Browser tests: `npm run test:browser` (Playwright, requires `npx playwright install chromium`).
 
@@ -110,6 +110,10 @@ Use an imperative subject <=72 characters, blank line, overview and distinct
 material-change bullets separated from the overview by one blank line.
 
 ## Repository setup for new plugins seeded from this template
+
+Create and verify `main` (never `master`) as the initial/default branch. During
+commons adoption, create `commons-adoption` from `main` and continue work there,
+leaving `main` intact. Never change global Git configuration to choose a branch.
 
 When setting up or configuring a newly created plugin repository (the branch-protection step is for repositories with a reviewer; skip it while working solo with plain git):
 1. Verify GitHub CLI authentication (`gh auth status`).

@@ -14,7 +14,7 @@ This template contains **no plugin logic** — only the tooling and a minimal
 
 ## Use this template
 
-1. Click **Use this template → Create a new repository** on GitHub.
+1. Click **Use this template → Create a new repository** on GitHub. Use `main`, not `master`, as the initial/default branch; verify it after cloning. Create `commons-adoption` from `main` and continue development there during commons adoption.
 2. Update the per-plugin placeholders (account-level values are already filled in):
    - `manifest.json`: `id`, `name`, `description` (`author`/`authorUrl` are pre-filled with your account).
    - `package.json`: `name`, `description` (`author` is pre-filled).
@@ -68,7 +68,7 @@ you can still direct-push or force-push when needed. Re-running is idempotent.
 
 - `npm run dev` — watch and rebuild `main.js` with esbuild.
 - `npm run lint` — ESLint with zero-warning policy.
-- `npm run build` — lint + type-check + production bundle.
+- `npm run build` — local checks + unit tests + production bundle.
 - `npm run format` — Prettier write over `src`.
 - `npm run test:run` — Vitest unit/integration suite.
 - `npm run test:browser` — Playwright browser regression suite.
