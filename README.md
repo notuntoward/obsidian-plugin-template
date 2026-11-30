@@ -23,6 +23,20 @@ This template contains **no plugin logic** — only the tooling and a minimal
 3. Install dependencies: `npm install`
 4. Start developing: `npm run dev`
 
+## AI-assisted Obsidian development
+
+For vault operations and plugin debugging, use the shared `obsidian-cli` agent
+skill when available. It is installed personally at `~/.agents/skills/obsidian-cli`
+by [kilo-dotfiles](https://github.com/notuntoward/kilo-dotfiles), not bundled
+with this template. It loads on demand in compatible harnesses. Follow this
+repository's instructions and any applicable global safeguards for builds,
+vault targeting, and Windows Git Bash.
+
+For collaborators or cloud agents without that personal setup, the
+[official Obsidian skills](https://github.com/obsidianmd/obsidian-skills) are
+an optional reference. Install or copy a skill into a repository only when its
+users need it; do not duplicate the whole collection in every plugin.
+
 ## What's checked
 
 | Check | How | Runs on |
