@@ -37,6 +37,13 @@ For collaborators or cloud agents without that personal setup, the
 an optional reference. Install or copy a skill into a repository only when its
 users need it; do not duplicate the whole collection in every plugin.
 
+The accepted evidence-first testing procedure is included in the template's
+root `AGENTS.md`; Copilot/Gemini pointer files load that same source. On the
+first green-test/real-app disagreement, gather bounded evidence, reproduce the
+observed condition and verify the actual result rather than guessing another
+fix. Use disposable profiles/vaults for automated app regressions, not user
+data. No shared real-Obsidian runner is bundled by this documentation update.
+
 ## What's checked
 
 | Check | How | Runs on |
